@@ -1,0 +1,7 @@
+MiniCompiler\MiniCompiler.class
+MiniCompiler\symbolTable.class
+MiniCompiler\token.class
+MiniCompiler\parser.class
+MiniCompiler\symbol.class
+MiniCompiler\tokenType.class
+MiniCompiler\lexer.class
